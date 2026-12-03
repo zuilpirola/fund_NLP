@@ -21,7 +21,7 @@ Description of the evaluation instruments (individual and group): tests, practic
 |:-------------------|:-------------|:-----------|
 | Presentation (LDA) | Week 5       | 15%        |
 | Midterm test       | Week 7       | 25%        |
-| Practical Report: BERT | Week 13   | 25%        |
+| [Practical Report: BERT](XX_QP2/README.md) | Week 13 | 25% |
 | Final exam         | Week 14      | 35%        |
 
 *Additional information may include general guidelines such as the type of support provided to students during project development; bibliographic references and useful websites; and indications for writing assignments.*
